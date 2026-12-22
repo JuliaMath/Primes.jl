@@ -184,6 +184,11 @@ end
 # Issue 25
 @test primes(-2, 7) == primes(0, 7) == primes(2, 7)
 
+# Issue 82
+@test primes(0) == primes(-5) == primes(1) == Int[]
+@test primes(0) isa Vector{Int}
+@test primes(2) == [2]
+
 @test !isprime(1000000003)
 @test !isprime(1000000005)
 @test  isprime(1000000007)
