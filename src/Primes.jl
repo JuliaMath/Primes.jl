@@ -39,7 +39,7 @@ function primes(lo::Int, hi::Int)
     end
     return list
 end
-primes(n::Int) = n < 1 ? Int[] : primes(1, n)
+primes(n::Int) = n < 2 ? Int[] : primes(2, n)
 
 function _generate_min_factors(limit)
     function min_factor(n)
